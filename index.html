@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANASWAR B. | PEAK</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #d4af60;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 570px;
+  padding: 130px 10%;
+  background: linear-gradient(110deg, #111 45%, #241b0b);
+}
+
+.hero small {
+  color: #d4af60;
+  letter-spacing: 4px;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 7vw, 85px);
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: #d4af60;
+}
+
+.hero p {
+  color: #aaa;
+  line-height: 2;
+  max-width: 550px;
+}
+
+.section {
+  padding: 85px 10%;
+}
+
+.section h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.gold {
+  color: #d4af60;
+}
+
+.about {
+  border-bottom: 1px solid #292929;
+}
+
+.about p {
+  color: #aaa;
+  line-height: 2;
+  max-width: 700px;
+}
+
+.business-card {
+  margin-top: 35px;
+  padding: 35px;
+  border: 1px solid #4b3b20;
+  background: #111;
+  border-radius: 14px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}
+.business-card:hover {
+  transform: translateY(-5px);
+  border-colour: #d4af60;
+  box-shadow: 0 10px 30px rgba(212,175,96,0.15);
+}
+.business-card h3 {
+  font-size: 25px;
+  color: #d4af60;
+  margin-bottom: 15px;
+}
+
+.business-card p {
+  color: #aaa;
+  line-height: 1.8;
+}
+
+.photo-placeholder {
+  height: 220px;
+  margin: 20px 0;
+  background: linear-gradient(135deg, #282117, #080808);
+  border: 1px solid #554322;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #d4af60;
+  letter-spacing: 2px;
+}
+.business-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    display:block;
+    margin:20px 0;
+    border-radius: 10px;
+}
+.business-card img {
+  transition: transform 0.4s ease;
+}
+.business-card:hover img {
+  transform: scale(1.02);
+}
+footer {
+  text-align: center;
+  padding: 35px;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 12px;
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 20px;
+  }
+  nav a {
+    margin-left: 8px;
+    font-size: 10px;
+  }
+  .hero {
+    padding: 100px 7%;
+  }
+  .section {
+    padding: 65px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PEAK.</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#businesses">BUSINESSES</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <small>ENTREPRENEUR & BUSINESS OWNER</small>
+  <h1>ANASWAR <span>B.</span></h1>
+  <p>
+    Welcome to my official business portfolio.
+    Discover the businesses and vision behind PEAK.
+  </p>
+</section>
+
+<section class="section about" id="about">
+  <h2>About <span class="gold">Me</span></h2>
+  <p>
+    I am Anaswar B., the founder behind PEAK.
+    My vision is to build quality businesses
+    and create memorable experiences through
+    entertainment, energy and automotive care.
+  </p>
+</section>
+
+<section class="section" id="businesses">
+  <h2>Our <span class="gold">Businesses</span></h2>
+
+  <div class="business-card">
+    <h3>PEAK DETAILING STUDIO</h3>
+   <img src="images/peak-detailing.jpeg" alt="PEAK Detailing studio">
+    <p>
+      A premium automotive detailing destination
+      focused on vehicle care, detailing,
+      protection and customisation.
+    </p>
+  </div>
+
+  <div class="business-card">
+    <h3>PEAK PETROLEUM</h3>
+    <img src="images/peak-petroleum.jpeg" alt="PEAK Petroleum">
+    <p>
+      A fuel and energy business committed to
+      reliable service, convenience and
+      customer satisfaction.
+    </p>
+  </div>
+
+  <div class="business-card">
+    <h3>PEAK CINEMAS</h3>
+    <img src="images/peak-cinema.jpeg" alt="PEAK cinemas">
+    <p>
+      An entertainment destination bringing
+      people together through cinema and
+      unforgettable movie experiences.
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 ANASWAR B. | PEAK BUSINESS GROUP
+</footer>
+
+</body>
+</html>
